@@ -50,7 +50,15 @@ npx playwright install
 
 # Run tests
 npm run test:e2e
+
+# Run tests and save text report to docs/test_report/report.txt
+npm run test:e2e:report
 ```
+
+## Documentation
+
+- **Screenshots:** [docs/screenshots/](docs/screenshots/) — UI screenshots (user profiles, login, products, dashboard, settings, analytics)
+- **Test report:** [docs/test_report/](docs/test_report/) — Playwright E2E test results (HTML and text)
 
 ## Project Structure
 
