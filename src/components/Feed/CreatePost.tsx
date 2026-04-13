@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Avatar } from '../ui/Avatar'
 import { Button } from '../ui/Button'
+import { UserAvatar } from './UserAvatar'
 
 interface CreatePostProps {
   userAvatarUrl: string
@@ -25,7 +25,7 @@ export function CreatePost({ userAvatarUrl, userName, onSubmit }: CreatePostProp
       className="bg-white dark:bg-gray-800 rounded-xl shadow-md border border-gray-200 dark:border-gray-700 p-4"
     >
       <div className="flex gap-3">
-        <Avatar src={userAvatarUrl} alt={userName} size="md" />
+        <UserAvatar userName={userName} avatarUrl={userAvatarUrl} size="md" />
         <div className="flex-1">
           <textarea
             value={content}

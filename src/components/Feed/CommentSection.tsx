@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Comment } from '../../types/post'
-import { Avatar } from '../ui/Avatar'
+import { UserAvatar } from './UserAvatar'
 
 interface CommentSectionProps {
   comments: Comment[]
@@ -15,7 +15,7 @@ export function CommentSection({ comments, onAddComment }: CommentSectionProps) 
       <div className="space-y-3">
         {comments.map((c) => (
           <div key={c.id} className="flex gap-3">
-            <Avatar src={c.avatarUrl} alt={c.userName} size="sm" />
+            <UserAvatar userName={c.userName} avatarUrl={c.avatarUrl} size="sm" />
             <div>
               <p className="text-sm font-medium text-gray-900 dark:text-gray-100">
                 {c.userName}

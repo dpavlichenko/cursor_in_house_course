@@ -8,8 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test:e2e": "playwright test -c e2e-tests/playwright.config.ts",
-    "test:e2e:report": "playwright test -c e2e-tests/playwright.config.ts --reporter=list 2>&1 | tee docs/test_report/report.txt"
+    "test:e2e": "cross-env PLAYWRIGHT_BROWSERS_PATH=0 playwright test -c e2e-tests/playwright.config.ts",
+    "test:e2e:report": "cross-env PLAYWRIGHT_BROWSERS_PATH=0 playwright test -c e2e-tests/playwright.config.ts --reporter=list 2>&1 | tee docs/test_report/report.txt"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -18,11 +18,12 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.13.0",
-    "@playwright/test": "^1.58.2",
+    "@playwright/test": "^1.59.1",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.3",
     "autoprefixer": "^10.4.20",
+    "cross-env": "^10.1.0",
     "eslint": "^9.13.0",
     "eslint-plugin-react-hooks": "^5.0.0",
     "eslint-plugin-react-refresh": "^0.4.14",

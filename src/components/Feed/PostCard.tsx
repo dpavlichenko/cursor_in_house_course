@@ -1,6 +1,6 @@
 import { Post } from '../../types/post'
-import { Avatar } from '../ui/Avatar'
 import { CommentSection } from './CommentSection'
+import { UserAvatar } from './UserAvatar'
 
 interface PostCardProps {
   post: Post
@@ -16,7 +16,7 @@ export function PostCard({ post, onLike, onComment }: PostCardProps) {
   return (
     <article className="bg-white dark:bg-gray-800 rounded-xl shadow-md border border-gray-200 dark:border-gray-700 overflow-hidden">
       <div className="p-4 flex items-center gap-3">
-        <Avatar src={post.userAvatarUrl} alt={post.userName} size="md" />
+        <UserAvatar userName={post.userName} avatarUrl={post.userAvatarUrl} size="md" />
         <div>
           <p className="font-semibold text-gray-900 dark:text-gray-100">
             {post.userName}
